@@ -1,0 +1,19 @@
+{
+  "integratedAt": "2026-03-24T14:53:03.631837Z",
+  "source": "user-story-automation",
+  "user": {
+    "email": "mailtotaj.rahman@gmail.com",
+    "github": "tajmilur-rahman"
+  },
+  "totalStories": 1,
+  "stories": [
+    {
+      "definitionOfDone": "• Architecture Design: Design of the search algorithm and data storage for full-text search functionality. • Database Schema Design: Schema design for storing and indexing agent profiles for full-text search. • Unit Tests: Unit tests for the full-text search functionality to ensure accuracy and relevance of search results.",
+      "description": "Full-text Search: Users want to type in any fragment of an agent's name, designation, company, city, description/bio, hobbies, fun-facts, or any other associated information with the user.",
+      "id": 1,
+      "source_quote": "",
+      "testCases": "Test: Full-text Search: Users want to type in any fragment of an agent's name, designation, company, city, description/bio, hobbies, fun-facts, or any other associated information with the user.\nExpected: System performs full-text search: users want to type in any fragment of an agent's name, designation, company, city, description/bio, hobbies, fun-facts, or any other associated information with the user. successfully with valid output data",
+      "title": "Full-text Search: Users Want To"
+    }
+  ]
+}
